@@ -1,4 +1,4 @@
-# Photo for Fugleramme
+# Photos for Fugleramme
 
 An optional collection of photographic bird cut-outs for [Fugleramme](https://github.com/arnegiacomo/fugleramme). A bird might be banking in flight, gripping a twig or lifting off the water. While Fugleramme's amazing `classic` look is wonderful, the artists were limited in their subject access compared to modern talented photographers who can capture birds in new and amazing ways with incredible detail. This project aims to bring some of that dynamism while retaining the essence of Fugleramme's character. The bird pixels come from the original photograph with no generative editing of the photos. We edit the mask by hand where needed and keep a little of the surroundings where they help the pose read naturally.
 
@@ -29,7 +29,7 @@ What share of the birds heard in 2025 could we illustrate? **Detections covered*
 
 ## Install
 
-Photo is optional. It needs no photo service, account or segmentation software on the frame. Only birds with matching artwork can appear. Keep Classic available so you can switch back.
+The photo collection is completely optional. It needs no photo service, account or segmentation software on the frame. Only birds with matching artwork can appear. Keep Classic available so you can switch back.
 
 From a Fugleramme source checkout, clone the pack into an unused style directory.
 
