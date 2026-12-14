@@ -2,7 +2,7 @@
 
 [Photo coverage table](README.md#coverage) · [BirdWeather Data Explorer](https://app.birdweather.com/data) · [GraphQL API](https://app.birdweather.com/api/index.html)
 
-Thank you to BirdWeather and the people who run its listening stations. The figures are our own calculations from BirdWeather aggregates, retrieved on 14 December 2026 for the 2025 calendar year (UTC). We use the six regions offered by the explorer. Australia is in Oceania.
+Thank you to BirdWeather and the people who run its listening stations. The figures are our own calculations from BirdWeather aggregates, retrieved on 14 and 15 December 2026 for the 2025 calendar year (UTC). We use the six regions offered by the explorer. Australia is in Oceania.
 
 ## How to read the table
 

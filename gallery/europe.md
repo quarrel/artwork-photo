@@ -2,7 +2,7 @@
 
 [Oceania](oceania.md) · **Europe** · [North America](north-america.md) · [Asia](asia.md) · [Africa](africa.md) · [South America](south-america.md)
 
-**27 of the estimated top 100 species** · 43 photographs. Only birds in the pack are shown. [How we select them](../COVERAGE.md#gallery).
+**29 of the estimated top 100 species** · 46 photographs. Only birds in the pack are shown. [How we select them](../COVERAGE.md#gallery).
 
 Open `gallery/europe.html` in a local copy of the pack to browse all poses and open individual photographs.
 
@@ -12,4 +12,4 @@ Open `gallery/europe.html` in a local copy of the pack to browse all poses and o
 
 ![Eurasian Collared-Dove, Eurasian Wren, Dunnock, European Greenfinch, Common Chaffinch, Black Redstart, Eurasian Blackcap, Common Swift, Long-tailed Tit, Rook](europe-02.webp)
 
-![Eurasian Coot, Song Thrush, Mallard, Common Moorhen, Grey Heron, Common Kingfisher, Common Sandpiper](europe-03.webp)
+![Eurasian Tree Sparrow, Eurasian Coot, Song Thrush, Greater White-fronted Goose, Mallard, Common Moorhen, Grey Heron, Common Kingfisher, Common Sandpiper](europe-03.webp)
