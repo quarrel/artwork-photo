@@ -1,5 +1,9 @@
 # Photos for Fugleramme
 
+[![Fugleramme kiosk showing a Noisy Miner in the spotlight surrounded by 18 other birds](gallery/kiosk.png)](gallery/kiosk.png)
+
+<sub>The photos in action on a 1920 × 1080 kiosk with live BirdNET-Go detections. This prototype renderer preserves white plumage and adds space between birds. [Photographers, originals and licences](ATTRIBUTION.md).</sub>
+
 An optional collection of photographic bird cut-outs for [Fugleramme](https://github.com/arnegiacomo/fugleramme). A bird might be banking in flight, gripping a twig or lifting off the water. While Fugleramme's amazing `classic` look is wonderful, the artists were limited in their subject access compared to modern talented photographers who can capture birds in new and amazing ways with incredible detail. This project aims to bring some of that dynamism while retaining the essence of Fugleramme's character. The bird pixels come from the original photograph with no generative editing of the photos. We edit the mask by hand where needed and keep a little of the surroundings where they help the pose read naturally.
 
 [<img src="birds/oriolus-sagittatus.webp" alt="Olive-backed Oriole on a branch" width="22%" align="middle">](ATTRIBUTION.md) [<img src="birds/eolophus-roseicapilla-3.webp" alt="Galah on a branch" width="19%" align="middle">](ATTRIBUTION.md) [<img src="birds/trichoglossus-moluccanus-2.webp" alt="Rainbow Lorikeet in flight" width="49%" align="middle">](ATTRIBUTION.md)
