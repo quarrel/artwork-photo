@@ -83,6 +83,18 @@
    613
   ]
  },
+ "birds/aegithalos-caudatus.webp": {
+  "box": [
+   0.26926,
+   0,
+   0.99646,
+   1
+  ],
+  "cut": [
+   1200,
+   802
+  ]
+ },
  "birds/alcedo-atthis-2.webp": {
   "box": [
    0.12032,
@@ -311,6 +323,18 @@
    890
   ]
  },
+ "birds/apus-apus.webp": {
+  "box": [
+   0.13107,
+   0.10009,
+   0.89745,
+   0.92412
+  ],
+  "cut": [
+   1200,
+   1122
+  ]
+ },
  "birds/ardea-alba-2.webp": {
   "box": [
    0.353,
@@ -393,6 +417,18 @@
   "cut": [
    1200,
    846
+  ]
+ },
+ "birds/bombycilla-cedrorum.webp": {
+  "box": [
+   0.02551,
+   0,
+   1,
+   0.99772
+  ],
+  "cut": [
+   892,
+   916
   ]
  },
  "birds/burhinus-grallarius-2.webp": {
@@ -501,6 +537,18 @@
   "cut": [
    1200,
    700
+  ]
+ },
+ "birds/calypte-anna.webp": {
+  "box": [
+   0.01148,
+   0.13994,
+   0.96995,
+   0.89137
+  ],
+  "cut": [
+   1045,
+   626
   ]
  },
  "birds/cardinalis-cardinalis.webp": {
@@ -743,6 +791,18 @@
    838
   ]
  },
+ "birds/corvus-frugilegus.webp": {
+  "box": [
+   0.05723,
+   0,
+   1,
+   0.9121
+  ],
+  "cut": [
+   1200,
+   904
+  ]
+ },
  "birds/corvus-mellori-2.webp": {
   "box": [
    0.3561811505507956,
@@ -765,6 +825,18 @@
   "cut": [
    1200,
    830
+  ]
+ },
+ "birds/corvus-orru.webp": {
+  "box": [
+   0,
+   0,
+   0.99818,
+   0.95137
+  ],
+  "cut": [
+   1200,
+   879
   ]
  },
  "birds/cracticus-nigrogularis-2.webp": {
@@ -885,6 +957,18 @@
   "cut": [
    813,
    1200
+  ]
+ },
+ "birds/dryobates-pubescens.webp": {
+  "box": [
+   0.49041,
+   0,
+   1,
+   1
+  ],
+  "cut": [
+   1200,
+   1020
   ]
  },
  "birds/egretta-novaehollandiae-2.webp": {
@@ -1077,6 +1161,18 @@
   "cut": [
    775,
    1001
+  ]
+ },
+ "birds/fringilla-coelebs.webp": {
+  "box": [
+   0.00099,
+   0,
+   0.99901,
+   0.77262
+  ],
+  "cut": [
+   1200,
+   811
   ]
  },
  "birds/fulica-atra-2.webp": {
@@ -1412,6 +1508,18 @@
   ],
   "cut": [
    960,
+   1200
+  ]
+ },
+ "birds/melanerpes-carolinus.webp": {
+  "box": [
+   0.00071,
+   0.00413,
+   0.76575,
+   0.92112
+  ],
+  "cut": [
+   595,
    1200
   ]
  },
@@ -1787,6 +1895,18 @@
    1135
   ]
  },
+ "birds/phoenicurus-ochruros.webp": {
+  "box": [
+   0.00183,
+   0,
+   0.98813,
+   0.75075
+  ],
+  "cut": [
+   1095,
+   1118
+  ]
+ },
  "birds/phylloscopus-collybita.webp": {
   "box": [
    0.00049,
@@ -1895,6 +2015,42 @@
    1200
   ]
  },
+ "birds/poecile-atricapillus.webp": {
+  "box": [
+   0,
+   0.0684,
+   0.65044,
+   0.76873
+  ],
+  "cut": [
+   1200,
+   1071
+  ]
+ },
+ "birds/poecile-carolinensis.webp": {
+  "box": [
+   0.08303,
+   0,
+   0.71615,
+   0.84662
+  ],
+  "cut": [
+   1200,
+   782
+  ]
+ },
+ "birds/poecile-rufescens.webp": {
+  "box": [
+   0.25139,
+   0.00927,
+   0.99668,
+   0.87234
+  ],
+  "cut": [
+   1200,
+   1006
+  ]
+ },
  "birds/porphyrio-melanotus-2.webp": {
   "box": [
    0.03055,
@@ -1917,6 +2073,18 @@
   "cut": [
    988,
    882
+  ]
+ },
+ "birds/prunella-modularis.webp": {
+  "box": [
+   0.00454,
+   0.00407,
+   0.84807,
+   0.84759
+  ],
+  "cut": [
+   1200,
+   936
   ]
  },
  "birds/psophodes-olivaceus.webp": {
@@ -2051,6 +2219,18 @@
    344
   ]
  },
+ "birds/sitta-carolinensis.webp": {
+  "box": [
+   0.00104,
+   0.22914,
+   1,
+   0.67421
+  ],
+  "cut": [
+   1169,
+   1200
+  ]
+ },
  "birds/spilopelia-chinensis.webp": {
   "box": [
    0.00467,
@@ -2097,6 +2277,30 @@
   "cut": [
    980,
    1200
+  ]
+ },
+ "birds/streptopelia-decaocto.webp": {
+  "box": [
+   0,
+   0,
+   1,
+   0.7537
+  ],
+  "cut": [
+   928,
+   863
+  ]
+ },
+ "birds/sylvia-atricapilla.webp": {
+  "box": [
+   0.00391,
+   0.00135,
+   0.99378,
+   0.7349
+  ],
+  "cut": [
+   1200,
+   1024
   ]
  },
  "birds/thalasseus-bergii-2.webp": {
@@ -2267,6 +2471,18 @@
    1200
   ]
  },
+ "birds/troglodytes-troglodytes.webp": {
+  "box": [
+   0.0091,
+   0.01958,
+   0.98211,
+   0.77542
+  ],
+  "cut": [
+   1039,
+   1200
+  ]
+ },
  "birds/turdus-merula-2.webp": {
   "box": [
    0.0,
@@ -2409,6 +2625,30 @@
   "cut": [
    721,
    1200
+  ]
+ },
+ "birds/zenaida-macroura.webp": {
+  "box": [
+   0.27261,
+   0.00071,
+   0.72272,
+   1
+  ],
+  "cut": [
+   1200,
+   1069
+  ]
+ },
+ "birds/zonotrichia-albicollis.webp": {
+  "box": [
+   0.00432,
+   0.00138,
+   0.74506,
+   0.84766
+  ],
+  "cut": [
+   1200,
+   648
   ]
  },
  "birds/zosterops-lateralis.webp": {

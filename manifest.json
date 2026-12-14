@@ -62,6 +62,16 @@
     "licence_url": "https://creativecommons.org/licenses/by/2.0/",
     "direction": "right"
   },
+  "birds/aegithalos-caudatus.webp": {
+    "source": "Alexis Lours",
+    "url": "https://commons.wikimedia.org/wiki/File:Long-tailed_Tit_2025_03_20_02.jpg",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "notice": "“Long-tailed Tit 2025 03 20 02.jpg”",
+    "pose": "branch",
+    "medium": "photo",
+    "direction": "left"
+  },
   "birds/alcedo-atthis-2.webp": {
     "source": "Prasan Shrestha",
     "url": "https://commons.wikimedia.org/wiki/File:Common_kingfisher_in_flight.jpg",
@@ -233,6 +243,16 @@
     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
     "direction": "right"
   },
+  "birds/apus-apus.webp": {
+    "source": "Alexis Lours",
+    "url": "https://commons.wikimedia.org/wiki/File:Common_Swift_2025_07_18_02.jpg",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "notice": "“Common Swift 2025 07 18 02.jpg”",
+    "pose": "flight",
+    "medium": "photo",
+    "direction": "left"
+  },
   "birds/ardea-alba-2.webp": {
     "source": "Вячеслав Юсупов",
     "url": "https://www.inaturalist.org/photos/216588370",
@@ -293,6 +313,16 @@
     "licence": "CC BY 4.0",
     "licence_url": "https://creativecommons.org/licenses/by/4.0/",
     "profile": "https://www.inaturalist.org/people/kalvinchan",
+    "pose": "branch",
+    "medium": "photo",
+    "direction": "right"
+  },
+  "birds/bombycilla-cedrorum.webp": {
+    "source": "Braden J. Judson",
+    "url": "https://www.inaturalist.org/photos/111540920",
+    "licence": "CC0 1.0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "profile": "https://www.inaturalist.org/people/bradenjudson",
     "pose": "branch",
     "medium": "photo",
     "direction": "right"
@@ -377,6 +407,16 @@
     "licence": "CC BY-SA 4.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "direction": "right"
+  },
+  "birds/calypte-anna.webp": {
+    "source": "Marcel_Pepin",
+    "url": "https://www.inaturalist.org/photos/319360673",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "profile": "https://www.inaturalist.org/people/marcel_pepin",
+    "pose": "branch",
+    "medium": "photo",
+    "direction": "left"
   },
   "birds/cardinalis-cardinalis.webp": {
     "source": "Rhododendrites",
@@ -563,6 +603,16 @@
     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "direction": "left"
   },
+  "birds/corvus-frugilegus.webp": {
+    "source": "Hobbyfotowiki",
+    "url": "https://commons.wikimedia.org/wiki/File:Saatkr%C3%A4he_3.jpg",
+    "licence": "CC0 1.0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "notice": "“Saatkrähe 3.jpg”",
+    "pose": "ground",
+    "medium": "photo",
+    "direction": "left"
+  },
   "birds/corvus-mellori-2.webp": {
     "source": "2020 David Jenkins (birdsaspoetry.com)",
     "url": "https://commons.wikimedia.org/wiki/File:Little_Raven_Home_Improvements_%2850063763648%29.jpg",
@@ -580,6 +630,16 @@
     "licence": "CC BY 4.0",
     "licence_url": "https://creativecommons.org/licenses/by/4.0/",
     "direction": "right"
+  },
+  "birds/corvus-orru.webp": {
+    "source": "SkippingShoe",
+    "url": "https://www.inaturalist.org/photos/659988080",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "profile": "https://www.inaturalist.org/people/skipshoemaker",
+    "pose": "ground",
+    "medium": "photo",
+    "direction": "left"
   },
   "birds/cracticus-nigrogularis-2.webp": {
     "source": "Martin Rady",
@@ -672,6 +732,16 @@
     "licence": "CC BY-SA 4.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "direction": "right"
+  },
+  "birds/dryobates-pubescens.webp": {
+    "source": "Matt Felperin",
+    "url": "https://www.inaturalist.org/photos/458395355",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "profile": "https://www.inaturalist.org/people/mattyfelp",
+    "pose": "branch",
+    "medium": "photo",
+    "direction": "left"
   },
   "birds/egretta-novaehollandiae-2.webp": {
     "source": "Gronk Oz",
@@ -817,6 +887,16 @@
     "licence": "CC BY 2.0",
     "licence_url": "https://creativecommons.org/licenses/by/2.0/",
     "direction": "right"
+  },
+  "birds/fringilla-coelebs.webp": {
+    "source": "Martin Kunz",
+    "url": "https://commons.wikimedia.org/wiki/File:Fringilla_coelebs_on_branch.jpg",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+    "notice": "“Fringilla coelebs on branch.jpg”",
+    "pose": "branch",
+    "medium": "photo",
+    "direction": "left"
   },
   "birds/fulica-atra-2.webp": {
     "source": "Prasan Shrestha",
@@ -1069,6 +1149,16 @@
     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "notice": "“Bell Miner 1 - Nepean Weir.jpg”",
     "profile": "https://www.jjharrison.com.au/",
+    "pose": "branch",
+    "medium": "photo",
+    "direction": "right"
+  },
+  "birds/melanerpes-carolinus.webp": {
+    "source": "lwolfartist",
+    "url": "https://commons.wikimedia.org/wiki/File:Red-bellied_woodpecker_burtonsville_12.15.24_DSC_9089-topaz-rawdenoise.jpg",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+    "notice": "“Red-bellied woodpecker burtonsville 12.15.24 DSC 9089-topaz-rawdenoise.jpg”",
     "pose": "branch",
     "medium": "photo",
     "direction": "right"
@@ -1353,6 +1443,16 @@
     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "direction": "right"
   },
+  "birds/phoenicurus-ochruros.webp": {
+    "source": "Alexis Lours",
+    "url": "https://commons.wikimedia.org/wiki/File:Black_redstart_2023_11_05.jpg",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "notice": "“Black redstart 2023 11 05.jpg”",
+    "pose": "branch",
+    "medium": "photo",
+    "direction": "left"
+  },
   "birds/phylloscopus-collybita.webp": {
     "source": "Alexis Lours",
     "url": "https://commons.wikimedia.org/wiki/File:Common_Chiffchaff_2025_04_04_01.jpg",
@@ -1436,6 +1536,36 @@
     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "direction": "left"
   },
+  "birds/poecile-atricapillus.webp": {
+    "source": "Paul Danese",
+    "url": "https://commons.wikimedia.org/wiki/File:20241231_black_capped_chickadee_windsor_locks_canal_state_park_PD209512-s.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "notice": "“20241231 black capped chickadee windsor locks canal state park PD209512-s.jpg”",
+    "pose": "branch",
+    "medium": "photo",
+    "direction": "right"
+  },
+  "birds/poecile-carolinensis.webp": {
+    "source": "Andy Wilson",
+    "url": "https://www.inaturalist.org/photos/231142329",
+    "licence": "CC0 1.0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "profile": "https://www.inaturalist.org/people/andywilson",
+    "pose": "branch",
+    "medium": "photo",
+    "direction": "right"
+  },
+  "birds/poecile-rufescens.webp": {
+    "source": "Cricket Raspet",
+    "url": "https://www.inaturalist.org/photos/347438447",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "profile": "https://www.inaturalist.org/people/chilipossum",
+    "pose": "branch",
+    "medium": "photo",
+    "direction": "left"
+  },
   "birds/porphyrio-melanotus-2.webp": {
     "source": "birdsaspoetry.com (David Jenkins)",
     "url": "https://commons.wikimedia.org/wiki/File:Australasian_Swamphen%E2%80%A6Landing_Speed_-_Flickr_-_birdsaspoetry.jpg",
@@ -1453,6 +1583,16 @@
     "licence": "CC BY 4.0",
     "licence_url": "https://creativecommons.org/licenses/by/4.0/",
     "direction": "left"
+  },
+  "birds/prunella-modularis.webp": {
+    "source": "Alexis LOURS",
+    "url": "https://commons.wikimedia.org/wiki/File:Prunella_modularis_on_a_fence_post.jpg",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+    "notice": "“Prunella modularis on a fence post.jpg”",
+    "pose": "branch",
+    "medium": "photo",
+    "direction": "right"
   },
   "birds/psophodes-olivaceus.webp": {
     "source": "pimelea",
@@ -1554,6 +1694,16 @@
     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
     "direction": "left"
   },
+  "birds/sitta-carolinensis.webp": {
+    "source": "Martin Tremblay",
+    "url": "https://www.inaturalist.org/photos/501147586",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "profile": "https://www.inaturalist.org/people/martint66",
+    "pose": "branch",
+    "medium": "photo",
+    "direction": "left"
+  },
   "birds/spilopelia-chinensis.webp": {
     "source": "Johannes S.",
     "url": "https://www.inaturalist.org/photos/636597662",
@@ -1590,6 +1740,26 @@
     "licence": "CC BY-SA 4.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "direction": "right"
+  },
+  "birds/streptopelia-decaocto.webp": {
+    "source": "stevem4560",
+    "url": "https://commons.wikimedia.org/wiki/File:2022-04-06_Streptopelia_decaocto,_Plovdiv,_Bulgaria_1.jpg",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "notice": "“2022-04-06 Streptopelia decaocto, Plovdiv, Bulgaria 1.jpg”",
+    "pose": "branch",
+    "medium": "photo",
+    "direction": "right"
+  },
+  "birds/sylvia-atricapilla.webp": {
+    "source": "Alexis Lours",
+    "url": "https://commons.wikimedia.org/wiki/File:Eurasian_Blackcap_2025_04_05.jpg",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "notice": "“Eurasian Blackcap 2025 04 05.jpg”",
+    "pose": "branch",
+    "medium": "photo",
+    "direction": "left"
   },
   "birds/thalasseus-bergii-2.webp": {
     "source": "avocat",
@@ -1718,6 +1888,16 @@
     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "direction": "left"
   },
+  "birds/troglodytes-troglodytes.webp": {
+    "source": "Alexis Lours",
+    "url": "https://commons.wikimedia.org/wiki/File:Eurasian_wren_(Troglodytes_troglodytes).jpg",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "notice": "“Eurasian wren (Troglodytes troglodytes).jpg”",
+    "pose": "branch",
+    "medium": "photo",
+    "direction": "right"
+  },
   "birds/turdus-merula-2.webp": {
     "source": "Bengt Nyman",
     "url": "https://commons.wikimedia.org/wiki/File:NZ7_6931_(51844641169).jpg",
@@ -1825,6 +2005,26 @@
     "medium": "photo",
     "licence": "CC0 1.0",
     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "direction": "right"
+  },
+  "birds/zenaida-macroura.webp": {
+    "source": "Rhododendrites",
+    "url": "https://commons.wikimedia.org/wiki/File:Mourning_dove_perched_(61179).jpg",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "notice": "“Mourning dove perched (61179).jpg”",
+    "pose": "branch",
+    "medium": "photo",
+    "direction": "right"
+  },
+  "birds/zonotrichia-albicollis.webp": {
+    "source": "Matt Felperin",
+    "url": "https://www.inaturalist.org/photos/458187096",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "profile": "https://www.inaturalist.org/people/mattyfelp",
+    "pose": "branch",
+    "medium": "photo",
     "direction": "right"
   },
   "birds/zosterops-lateralis.webp": {

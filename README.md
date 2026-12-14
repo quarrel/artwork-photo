@@ -13,16 +13,16 @@ Olive-backed Oriole by Andrew Allen, CC BY 4.0. Galah by PotMart186, CC BY-SA 4.
 What share of the birds heard in 2025 could we illustrate? **Detections covered** counts every bird detection in [BirdWeather](https://www.birdweather.com/). **Species covered** counts each detected species once. [Method and limitations](COVERAGE.md).
 
 <!-- coverage -->
-**202 photographs of 115 species**
+**222 photographs of 135 species**
 
 | Continent | Detections covered | Species covered |
 | --- | ---: | ---: |
-| Oceania | 86.5% | 9.7% |
-| Africa | 21.5% | 4.4% |
-| Asia | 44.7% | 6.4% |
-| Europe | 63.9% | 7.6% |
-| North America | 42.6% | 4.2% |
-| South America | 1.8% | 1.8% |
+| Oceania | 89.0% | 11.5% |
+| Africa | 32.5% | 6.3% |
+| Asia | 49.1% | 7.7% |
+| Europe | 80.2% | 9.3% |
+| North America | 61.7% | 5.2% |
+| South America | 2.3% | 2.6% |
 <!-- /coverage -->
 
 ## Install
