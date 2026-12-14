@@ -4,7 +4,7 @@ An optional collection of photographic bird cut-outs for [Fugleramme](https://gi
 
 [<img src="birds/oriolus-sagittatus.webp" alt="Olive-backed Oriole on a branch" width="22%" align="middle">](ATTRIBUTION.md) [<img src="birds/eolophus-roseicapilla-3.webp" alt="Galah on a branch" width="19%" align="middle">](ATTRIBUTION.md) [<img src="birds/trichoglossus-moluccanus-2.webp" alt="Rainbow Lorikeet in flight" width="49%" align="middle">](ATTRIBUTION.md)
 
-Olive-backed Oriole by Andrew Allen, CC BY 4.0. Galah by PotMart186, CC BY-SA 4.0. Rainbow Lorikeet by Caroline Jones, CC BY 2.0. Backgrounds masked and images resized. [Originals, credits and licences](ATTRIBUTION.md).
+<sub>Olive-backed Oriole by Andrew Allen, CC BY 4.0. Galah by PotMart186, CC BY-SA 4.0. Rainbow Lorikeet by Caroline Jones, CC BY 2.0. Backgrounds masked and images resized. [Originals, credits and licences](ATTRIBUTION.md).</sub>
 
 **This collection is for non-commercial use only.** The [terms](LICENSE.md) explain what is covered. Each image keeps its own licence. Thank you to the photographers whose timing, patience and generosity make these close views of birds possible.
 
@@ -12,7 +12,7 @@ Olive-backed Oriole by Andrew Allen, CC BY 4.0. Galah by PotMart186, CC BY-SA 4.
 
 What share of the birds heard in 2025 could we illustrate? **Detections covered** counts every bird detection in [BirdWeather](https://www.birdweather.com/). **Species covered** counts each detected species once. [Method and limitations](COVERAGE.md).
 
-**[Gallery](gallery/oceania.md)** · Choose a continent below to see the birds we can illustrate from its estimated top 100. For ten birds at a time with alternate poses, open `gallery/oceania.html` in a browser from a local copy of the pack.
+**[Gallery](gallery/oceania.md)** · Choose a continent below to see the birds we can illustrate from its estimated top 100.
 
 <!-- coverage -->
 **222 photographs of 135 species**
