@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en-AU"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>@REGION · Photo for Fugleramme</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto;width:94%;max-width:1900px;background:#f6f2e7 url(paper.webp);color:#243c34;font:15px Georgia,serif}
+header,section,footer,nav,.turn{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+header,footer,.credit,button,.kicker,output,summary{font:14px/1.4 system-ui,sans-serif}
+header{padding:18px 0;border-bottom:1px solid #35442e55}
+strong,.kicker{letter-spacing:.15em;text-transform:uppercase;font-size:12px}
+a{color:inherit;text-underline-offset:4px;text-decoration:none}
+a:hover,[aria-current]{text-decoration:underline;text-decoration-color:#a55732}
+[aria-current]{font-weight:650}
+section{margin:16px 0}
+h1,h2{font-weight:400;margin:0}
+h1{font-size:clamp(34px,2.6vw,50px);letter-spacing:-.025em}
+h1 small{display:inline-block;font-size:18px;letter-spacing:0;font-style:italic;color:#65614e;margin-left:.55em}
+button{cursor:pointer;background:transparent;color:inherit;border:1px solid #36483866;border-radius:24px;padding:7px 15px}
+button:enabled:hover,button[aria-pressed=true]{background:#28493e;color:#fff}button:disabled{opacity:.33;cursor:default}
+main{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px 1.4vw}
+article{text-align:center}
+.art{height:clamp(170px,calc(50dvh - 239px),345px);display:block;padding:5px 4px 10px}
+img{width:100%;height:100%;object-fit:contain}
+.caption{min-height:97px}
+.kicker{color:#8b4a2b;font-size:11px}
+h2{font-size:clamp(18px,1.26vw,25px);margin:4px 0 2px}
+i{font-size:16px;color:#625941}
+.credit{overflow-wrap:anywhere;font-size:12px;color:#526359;margin-top:8px}
+footer{margin:12px 0;padding:13px 0;border-top:1px solid #35442e55;color:#575a4d;font-size:13px}
+footer a{text-decoration:underline}
+@media(max-width:1170px){main{grid-template-columns:repeat(3,minmax(0,1fr))}.art{height:24vw}}
+@media(max-width:760px){main{grid-template-columns:repeat(2,minmax(0,1fr))}.art{height:39vw}nav,.turn{gap:10px}button{padding:6px 9px}h1 small{font-size:15px}header{padding:12px 0}section{position:sticky;top:0;background:url(paper.webp);padding:8px 0}}
+@media(max-width:460px){main{grid-template-columns:1fr}.art{height:62vw}h1 small{display:block;margin:0}section{position:static}}
+</style>
+<header><strong>Fugleramme　/　Photo</strong><nav aria-label="Continent">@NAV</nav></header>
+<section><h1>@REGION <small>@COUNT of the top 100 species</small></h1>
+<div class="turn"><button id="mode" aria-pressed="false">All photos (@PHOTOS)</button>
+<button id="prev" aria-label="Previous page">←</button><output aria-live="polite"></output><button id="next" aria-label="Next page">→</button></div></section>
+<main>@ART</main>
+<footer><span>Regional selection · <a href="https://app.birdweather.com/data">BirdWeather</a> detections in 2025 by map area · Only species in the pack are shown.</span>
+<span>Masked and resized · Non-commercial collection · Select a bird for full size or its photographer for the original.</span></footer>
+<script>
+const birds=[...document.querySelectorAll('article')],prev=document.querySelector('#prev'),next=document.querySelector('#next'),mode=document.querySelector('#mode')
+let all=false,page=1
+function show(){
+ const list=birds.filter(b=>all||b.dataset.variant==='0'),last=Math.ceil(list.length/10)
+ page=Math.max(1,Math.min(last,page))
+ birds.forEach(b=>b.hidden=true)
+ list.slice((page-1)*10,page*10).forEach(b=>b.hidden=false)
+ document.querySelector('output').textContent=page+' / '+last
+ prev.disabled=page===1; next.disabled=page===last
+ mode.hidden=birds.every(b=>b.dataset.variant==="0")
+ mode.setAttribute('aria-pressed',String(all))
+ mode.textContent=all?'One per species':'All photos (@PHOTOS)'
+ scrollTo(0,0)
+}
+prev.onclick=()=>{page--;show()}
+next.onclick=()=>{page++;show()}
+mode.onclick=()=>{all=!all;page=1;show()}
+document.addEventListener('keydown',e=>{
+ if(e.metaKey||e.altKey||e.ctrlKey)return
+ if(e.key==='ArrowRight')next.click()
+ if(e.key==='ArrowLeft')prev.click()
+})
+show()
+</script></html>

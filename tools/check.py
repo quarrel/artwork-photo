@@ -145,7 +145,10 @@ def coverage(path, found):
         species, matched = int(row["species"]), int(row["matched"])
         require(0 <= covered <= total and total > 0, region)
         require(0 <= matched <= min(species, len(found)) and species > 0, region)
-        lines.append(f"| {region} | {covered / total:.1%} | {matched / species:.1%} |")
+        slug = region.lower().replace(" ", "-")
+        lines.append(
+            f"| [{region}](gallery/{slug}.md) | {covered / total:.1%} | {matched / species:.1%} |"
+        )
     return "\n".join(lines)
 
 

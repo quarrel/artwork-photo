@@ -29,3 +29,26 @@ uv run tools/check.py --coverage /path/to/collect.csv
 ```
 
 Only the derived percentages go into the README. No API access is needed on the frame.
+
+## Gallery
+
+The [gallery](gallery/oceania.md) shows one photograph per species in regional detection order, skipping birds without artwork. Open `gallery/oceania.html` locally to switch continents, use the arrow keys to turn pages or select **All photos** for alternate poses. Select a bird for its cut-out or the photographer for the original.
+
+BirdWeather's `topSpecies` query takes rectangular map bounds. We use the first 100 avian results for each area over the same 2025 period. A rectangle can include neighbouring countries or omit outlying islands. These estimated rankings are separate from the continent filters used for the coverage percentages.
+
+| Area | South-west (latitude, longitude) | North-east (latitude, longitude) |
+| --- | --- | --- |
+| Oceania | -52, 110 | 1, 179.99 |
+| Europe | 36, -11 | 72, 40 |
+| North America | 14, -169 | 74, -52 |
+| Asia | 1, 60 | 72, 179.99 |
+| Africa | -35, -18 | 36, 51 |
+| South America | -56, -82 | 12, -34 |
+
+To refresh the galleries after changing photographs, keep a private JSON object outside the repository. Each key is a continent name from the table and each value is an ordered list of 100 unique scientific names in Fugleramme filename form, including species without photographs. Resolve aliases before matching. With Google Chrome installed, run the following command.
+
+```sh
+uv run tools/gallery.py /path/to/gallery.json
+```
+
+The generator reads the pack locally and renders the GitHub sheets from the same interactive pages. Only matching artwork appears in the galleries. The complete rankings stay outside the pack.
