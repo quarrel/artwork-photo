@@ -93,4 +93,12 @@ Open `/tmp/photo-preview/web.png` and `panel.png` for the paper and dithered vie
 
 ## Before opening a pull request
 
-From the **Photo root**, run `uv run tools/check.py --write` to rebuild the credits and inventory, then `uv run tools/check.py` to check them. Review the diff. Maintainers [refresh coverage](COVERAGE.md#updating-coverage) when the species list changes. Include the WebP, geometry, manifest and generated changes together. Test the new bird with neighbouring birds, a two-line label and a Spotlight. Include a paper preview with credits in the pull request. Flag any exception to the resolution guideline and explain why the image earns it.
+- [ ] Verify the species, scientific filename and diagnostic markings. Number variants consecutively from the base filename, then `-2`, `-3` and so on.
+- [ ] Check the individual photo page again. Supply the date checked, photographer, full source, licence, required notices and any verified profile.
+- [ ] Check focus and the bird's span in Spotlight. Document any approved exception below 600 px in the manifest's `quality_note` and explain it in the pull request.
+- [ ] Inspect toes, perches, feather gaps, fringes and wash edges on paper. Compare a replacement with the previous version.
+- [ ] Check the pose, unmirrored direction, trimmed dimensions and bird box. Compare eye-to-bill proportions across similar poses.
+- [ ] Test Spotlight and a collage with neighbours and two-line labels. Attach a credited paper preview.
+- [ ] From the Photo root, run `uv run tools/check.py --write`, then `uv run tools/check.py --audit`. Review the diff for the WebP, manifest, names, geometry, credits and inventory.
+
+A pending gallery or coverage message is expected after artwork changes. [Maintainers](MAINTAINING.md) handle those steps with private data. Keep originals, masks, rankings and model files out of the submission.

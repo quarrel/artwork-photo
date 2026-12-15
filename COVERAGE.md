@@ -19,6 +19,8 @@ The baseline stays at 2025 when new artwork arrives. The source service may revi
 
 ## Updating coverage
 
+See the [maintenance checklist](MAINTAINING.md) for the combined coverage, credits and gallery build.
+
 Contributors can run the normal pack checks offline without BirdWeather data. Maintainers update the comparison after adding or removing species. A replacement photo or additional pose needs no new query.
 
 Keep the private aggregate file outside the repository. It contains one row per continent with the columns `continent,inventory,total,covered,species,matched`. The inventory is the SHA-256 digest of the sorted keys in `names.json`, joined by line feeds without a trailing newline, encoded as UTF-8. The checker rejects a stale inventory or an incomplete set of continents.

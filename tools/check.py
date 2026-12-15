@@ -17,8 +17,8 @@ from PIL import Image
 ROOT = Path(__file__).resolve().parents[1]
 
 
-def read(name):
-    return json.loads((ROOT / name).read_text(encoding="utf-8"))
+def read(name, root=ROOT):
+    return json.loads((root / name).read_text(encoding="utf-8"))
 
 
 def require(condition, message):
@@ -54,11 +54,30 @@ def licence(row):
     )
 
 
-def catalogue():
-    manifest = read("manifest.json")
-    geometry = read("geometry.json")
-    names = read("names.json")
-    style = read("artwork.json")
+def size_key(path, geometry):
+    return hashlib.sha256(
+        path.read_bytes() + json.dumps(geometry, sort_keys=True).encode()
+    ).hexdigest()
+
+
+def check_size(path, geometry, legacy, record):
+    w, h = geometry["cut"]
+    x, y, right, bottom = geometry["box"]
+    span = max((right - x) * w, (bottom - y) * h)
+    if (span < 600 or max(w, h) > 1200) and legacy != size_key(path, geometry):
+        require(max(w, h) <= 1200, f"{path.name}: export at most 1200 px")
+        require(
+            record.get("quality_note", "").strip(),
+            f"{path.name}: {span:.0f} px bird box below 600 px. Review in Spotlight and document any exception.",
+        )
+    return span, min(648 / span, 756 / max(w, h))
+
+
+def catalogue(root=ROOT, audit=False):
+    manifest = read("manifest.json", root)
+    geometry = read("geometry.json", root)
+    names = read("names.json", root)
+    style = read("artwork.json", root)
     require(
         style["schema_version"] == 1
         and style["display_name"] == "Photo"
@@ -67,17 +86,21 @@ def catalogue():
         and style["attribution"] == "ATTRIBUTION.md",
         "Check artwork.json",
     )
-    birds = {p.relative_to(ROOT).as_posix() for p in (ROOT / "birds").glob("*.webp")}
+    birds = {p.relative_to(root).as_posix() for p in (root / "birds").glob("*.webp")}
     perch = "perches/banksia-branch.webp"
     require(
-        set(manifest) == birds | {perch} and (ROOT / perch).is_file(),
+        set(manifest) == birds | {perch} and (root / perch).is_file(),
         "Manifest and files disagree",
     )
     require(set(geometry) == birds, "Geometry and files disagree")
+    legacy = read("tools/legacy-sizes.json", root)
+    variants = {}
     rows = []
     found = {}
     for path in sorted(birds):
         stem = re.sub(r"-\d+$", "", Path(path).stem)
+        require(re.fullmatch(r"[a-z]+(?:-[a-z]+)+", stem) and names[stem].strip(), path)
+        variants.setdefault(stem, set()).add(path)
         r = manifest[path]
         pose = r["pose"]
         require(pose in {"branch", "flight", "ground", "water"}, path)
@@ -86,14 +109,23 @@ def catalogue():
             path,
         )
         found.setdefault(stem, set()).add(pose)
-        with Image.open(ROOT / path) as im:
+        with Image.open(root / path) as im:
             require(im.format == "WEBP" and im.mode == "RGBA", path)
             alpha = im.getchannel("A")
             require(
-                list(alpha.crop(alpha.getbbox()).size) == geometry[path]["cut"], path
+                alpha.getbbox() == (0, 0, *im.size) and alpha.getextrema()[0] == 0,
+                f"{path}: trim transparent margins and check alpha",
+            )
+            require(
+                list(im.size) == geometry[path]["cut"], f"{path}: stale cut dimensions"
             )
         x, y, right, bottom = geometry[path]["box"]
         require(0 <= x < right <= 1 and 0 <= y < bottom <= 1, path)
+        span, zoom = check_size(root / path, geometry[path], legacy.get(path), r)
+        if audit and (span < 800 or zoom > 1 or max(geometry[path]["cut"]) > 1200):
+            print(
+                f"{path}: box {span:.0f} px, Spotlight {zoom:.2f}x, longest side {max(geometry[path]['cut'])} px"
+            )
         licence(r)
         author = r["source"]
         require(author.strip() and not re.search(r"[|`\n]", author), path)
@@ -106,7 +138,23 @@ def catalogue():
             f"| [{names[stem]}]({path}) | {pose} | {credit} | [Full photo]({source}) | "
             f"[{r['licence']}]({link(r['licence_url'])}) |"
         )
+    for key, paths in variants.items():
+        check_variants(key, paths)
     require(set(found) == set(names), "Check names.json against the bird filenames")
+    return found, credits_table(rows, manifest, perch), len(birds)
+
+
+def check_variants(key, paths):
+    expected = {f"birds/{key}.webp"} | {
+        f"birds/{key}-{i}.webp" for i in range(2, len(paths) + 1)
+    }
+    require(
+        paths == expected,
+        f"{key}: missing or misnumbered variants {sorted(expected ^ paths)}",
+    )
+
+
+def credits_table(rows, manifest, perch):
     header = f"""# Photographers and sources
 
 Thank you to the photographers who shared these birds. Open a bird for its cut-out or **Full photo** for the original photograph and its attribution. The photographer link goes to the credited source when a separate profile has not been verified.
@@ -118,7 +166,7 @@ The empty frame uses the public domain [banksia illustration]({manifest[perch]["
 | Bird | Pose | Photographer | Source | Licence |
 | --- | --- | --- | --- | --- |
 """
-    return found, header + "\n".join(sorted(rows)) + "\n", len(birds)
+    return header + "\n".join(sorted(rows)) + "\n"
 
 
 def coverage(path, found):
@@ -152,15 +200,64 @@ def coverage(path, found):
     return "\n".join(lines)
 
 
+def snapshot(root):
+    def digest(paths):
+        h = hashlib.sha256()
+        for p in sorted(paths):
+            h.update(p.relative_to(root).as_posix().encode() + b"\0")
+            h.update(hashlib.sha256(p.read_bytes()).digest())
+        return h.hexdigest()
+
+    table = (
+        (root / "README.md")
+        .read_text()
+        .split("<!-- coverage -->")[1]
+        .split("<!-- /coverage -->")[0]
+    )
+    return (
+        json.dumps(
+            {
+                "coverage": hashlib.sha256(table.encode()).hexdigest(),
+                "inputs": digest(
+                    [
+                        root / "names.json",
+                        root / "manifest.json",
+                        root / "gallery/paper.webp",
+                        *(root / "birds").glob("*.webp"),
+                    ]
+                ),
+                "galleries": digest(
+                    p
+                    for p in (root / "gallery").iterdir()
+                    if p.suffix in {".html", ".md"}
+                    or re.fullmatch(r"[a-z-]+-\d\d.webp", p.name)
+                ),
+            },
+            indent=2,
+        )
+        + "\n"
+    )
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--write", action="store_true")
     parser.add_argument(
         "--coverage", type=Path, help="Private BirdWeather aggregate CSV"
     )
+    parser.add_argument(
+        "--audit", action="store_true", help="List resolution and enlargement warnings"
+    )
     args = parser.parse_args()
-    found, credits, count = catalogue()
-    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    check_pack(ROOT, args.coverage, args.write, args.audit)
+    record = ROOT / "tools/generated.json"
+    if not record.exists() or record.read_text() != snapshot(ROOT):
+        print("Pending maintainer review: gallery inputs, sheets or coverage changed.")
+
+
+def check_pack(root, counts=None, write=False, audit=False):
+    found, credits, count = catalogue(root, audit)
+    readme = (root / "README.md").read_text(encoding="utf-8")
     start, end = "<!-- coverage -->", "<!-- /coverage -->"
     require(
         readme.count(start) == readme.count(end) == 1
@@ -168,8 +265,8 @@ def main():
         "Coverage markers",
     )
     table = readme.split(start)[1].split(end)[0].strip().split("\n\n", 1)[1]
-    if args.coverage:
-        table = coverage(args.coverage, found)
+    if counts:
+        table = coverage(counts, found)
     summary = f"**{count} photographs of {len(found)} species**\n\n{table}"
     readme = (
         readme.split(start)[0]
@@ -184,14 +281,18 @@ def main():
         "ATTRIBUTION.md": credits,
         "README.md": readme,
     }.items():
-        target = ROOT / path
-        if args.write:
+        target = root / path
+        if write:
             target.write_text(content, encoding="utf-8")
         else:
             require(
                 target.read_text(encoding="utf-8") == content,
                 f"Stale {path}. Run with --write",
             )
+    if not counts:
+        print(
+            "Contributor check only. Run tools/maintain.py --check to verify coverage and galleries."
+        )
     print(f"Checked {count} photographs of {len(found)} species")
 
 

@@ -16,7 +16,6 @@ from check import ROOT, read, require
 from PIL import Image
 from playwright.sync_api import sync_playwright
 
-GALLERY = ROOT / "gallery"
 REGIONS = ("Oceania", "Europe", "North America", "Asia", "Africa", "South America")
 
 
@@ -42,7 +41,7 @@ def card(path, name, key, rank, variant, record):
 </article>"""
 
 
-def render(page, region, keys, photos, names, manifest):
+def render(directory, page, region, keys, photos, names, manifest):
     nav = []
     links = []
     for other in REGIONS:
@@ -74,7 +73,7 @@ def render(page, region, keys, photos, names, manifest):
         .replace("@PHOTOS", str(len(cards)))
         .replace("@ART", "\n".join(cards))
     )
-    target = GALLERY / (stem + ".html")
+    target = directory / (stem + ".html")
     target.write_text(html, encoding="utf-8")
     page.goto(target.as_uri())
     page.add_style_tag(content="main { padding: 32px; }")
@@ -100,13 +99,13 @@ def render(page, region, keys, photos, names, manifest):
         group = titles[start : start + 10]
         require(page.locator("article:visible h2").all_text_contents() == group, region)
         shot = page.locator("main").screenshot()
-        sheet = GALLERY / f"{stem}-{start // 10 + 1:02}.webp"
+        sheet = directory / f"{stem}-{start // 10 + 1:02}.webp"
         with Image.open(BytesIO(shot)) as image:
             image.save(sheet, quality=85, method=5)
         sheets.add(sheet)
         lines.append(f"![{', '.join(group)}]({sheet.name})")
-    (GALLERY / (stem + ".md")).write_text("\n\n".join(lines) + "\n", encoding="utf-8")
-    for old in GALLERY.glob(stem + "-[0-9][0-9].webp"):
+    (directory / (stem + ".md")).write_text("\n\n".join(lines) + "\n", encoding="utf-8")
+    for old in directory.glob(stem + "-[0-9][0-9].webp"):
         if old not in sheets:
             old.unlink()
 
@@ -115,11 +114,16 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("rankings", type=Path)
     args = parser.parse_args()
-    rankings = json.loads(args.rankings.read_text(encoding="utf-8"))
+    build(ROOT, args.rankings)
+
+
+def build(root, rankings_path):
+    directory = root / "gallery"
+    rankings = json.loads(rankings_path.read_text(encoding="utf-8"))
     require(set(rankings) == set(REGIONS), "Expected six continents")
-    names, manifest = read("names.json"), read("manifest.json")
+    names, manifest = read("names.json", root), read("manifest.json", root)
     photos = defaultdict(list)
-    for path in read("geometry.json"):
+    for path in read("geometry.json", root):
         photos[re.sub(r"-\d+$", "", Path(path).stem)].append(path)
     require(set(photos) == set(names), "Check species names")
     with sync_playwright() as playwright:
@@ -131,7 +135,11 @@ def main():
         for region in REGIONS:
             keys = rankings[region]
             require(len(keys) == len(set(keys)) == 100, region)
-            render(page, region, keys, photos, names, manifest)
+            require(
+                all(re.fullmatch(r"[a-z]+(?:-[a-z]+)+", key) for key in keys), region
+            )
+            require(set(keys).intersection(names), f"No gallery matches for {region}")
+            render(directory, page, region, keys, photos, names, manifest)
         browser.close()
 
 
