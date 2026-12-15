@@ -33,8 +33,8 @@ footer a{text-decoration:underline}
 @media(max-width:460px){main{grid-template-columns:1fr}.art{height:62vw}h1 small{display:block;margin:0}section{position:static}}
 </style>
 <header><strong>Fugleramme　/　Photo</strong><nav aria-label="Continent"><a href="oceania.html" aria-current="page">Oceania</a><a href="europe.html">Europe</a><a href="north-america.html">North America</a><a href="asia.html">Asia</a><a href="africa.html">Africa</a><a href="south-america.html">South America</a></nav></header>
-<section><h1>Oceania <small>68 of the top 100 species</small></h1>
-<div class="turn"><button id="mode" aria-pressed="false">All photos (117)</button>
+<section><h1>Oceania <small>69 of the top 100 species</small></h1>
+<div class="turn"><button id="mode" aria-pressed="false">All photos (118)</button>
 <button id="prev" aria-label="Previous page">←</button><output aria-live="polite"></output><button id="next" aria-label="Next page">→</button></div></section>
 <main><article data-variant="0" hidden>
 <a class="art" href="../birds/trichoglossus-moluccanus-2.webp" target="_blank" title="Full size · Rainbow Lorikeet · flight"><img loading="lazy" src="../birds/trichoglossus-moluccanus-2.webp" alt="Rainbow Lorikeet, flight"></a>
@@ -457,6 +457,12 @@ footer a{text-decoration:underline}
 <div class="credit"><a href="https://commons.wikimedia.org/wiki/File:Greenfinch_-_Carduelis_chloris_(52611860450).jpg" title="" target="_blank">caroline legg</a>　·　<a href="https://creativecommons.org/licenses/by/2.0/" target="_blank">CC BY 2.0</a></div></div>
 </article>
 <article data-variant="0" hidden>
+<a class="art" href="../birds/sturnus-vulgaris.webp" target="_blank" title="Full size · European Starling · ground"><img loading="lazy" src="../birds/sturnus-vulgaris.webp" alt="European Starling, ground"></a>
+<div class="caption"><div class="kicker">№ 40　·　ground</div>
+<h2>European Starling</h2><i>Sturnus vulgaris</i>
+<div class="credit"><a href="https://www.inaturalist.org/photos/66490655" title="" target="_blank">Jon J. Laysell</a>　·　<a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank">CC BY-NC 4.0</a></div></div>
+</article>
+<article data-variant="0" hidden>
 <a class="art" href="../birds/pachycephala-rufiventris.webp" target="_blank" title="Full size · Rufous Whistler · branch"><img loading="lazy" src="../birds/pachycephala-rufiventris.webp" alt="Rufous Whistler, branch"></a>
 <div class="caption"><div class="kicker">№ 45　·　branch</div>
 <h2>Rufous Whistler</h2><i>Pachycephala rufiventris</i>
@@ -752,7 +758,7 @@ function show(){
  prev.disabled=page===1; next.disabled=page===last
  mode.hidden=birds.every(b=>b.dataset.variant==="0")
  mode.setAttribute('aria-pressed',String(all))
- mode.textContent=all?'One per species':'All photos (117)'
+ mode.textContent=all?'One per species':'All photos (118)'
  scrollTo(0,0)
 }
 prev.onclick=()=>{page--;show()}
