@@ -2,22 +2,20 @@
 
 [Photo coverage table](README.md#coverage) · [BirdWeather Data Explorer](https://app.birdweather.com/data) · [GraphQL API](https://app.birdweather.com/api/index.html)
 
-Thank you to BirdWeather and the people who run its listening stations. The figures are our own calculations from BirdWeather aggregates, retrieved on 14, 15 and 21 December 2026 for the 2025 calendar year (UTC). We use the six regions offered by the explorer. Australia is in Oceania.
+Thank you to BirdWeather and the people who run its listening stations. The figures are our own calculations from BirdWeather aggregates, retrieved on 14, 15 and 21 December 2026 for the 2025 calendar year (UTC). We use the six regions offered by the explorer.
 
 ## How to read the table
 
 - **Detections covered** is the percentage of bird detections for species with at least one photograph. Repeated calls count. A frequently detected bird can account for a large share.
-- **Species covered** is the percentage of distinct BirdWeather species detected in the region with at least one photograph. A rare visitor counts as much as a regular. Additional poses do not affect either measure.
+- **Species covered** is the percentage of distinct BirdWeather species detected in the region with at least one photograph. A rare visitor counts as much as a regular.
 
-The API counts detections classified as avian, with its default station filters. We impose no additional confidence threshold. Coverage depends on which stations were active, their locations, identification errors and recording habits. A missing species in one garden can be common elsewhere. These percentages cannot predict the mix on an individual frame.
+The API counts detections classified as avian, with its default station filters. We impose no additional confidence threshold. Coverage depends on which stations were active, their locations, identification errors and recording habits.
 
 ## Reproducing the calculation
 
 For each continent, use the BirdWeather `detections` query with `continents` set to the continent name in a one-element list, `classifications` set to `["avian"]` and a period from `2025-01-01T00:00:00Z` to `2025-12-31T23:59:59Z`. Request only `totalCount` and `speciesCount`. Repeat with `speciesIds` restricted to the collection. Match scientific names including Fugleramme aliases and verify each match. Divide each restricted count by its unrestricted counterpart and round the percentage to one decimal place.
 
 The baseline stays at 2025 when new artwork arrives. The source service may revise historical records. Maintain the original denominators locally and review any revisions before changing the baseline. No raw counts, species IDs, station lists or recordings are distributed with this pack.
-
-On 21 December, repeating the earlier Asia query returned fewer 2025 detections and species. The table uses the updated counts for covered birds and keeps the original regional totals. This explains the lower percentage for Asia despite the larger collection.
 
 ## Updating coverage
 
