@@ -19,15 +19,15 @@ What share of the birds heard in 2025 could we illustrate? **Detections covered*
 **[Gallery](gallery/oceania.md)** · Choose a continent below to see the birds we can illustrate from its estimated top 100.
 
 <!-- coverage -->
-**312 photographs of 217 species**
+**318 photographs of 223 species**
 
 | Continent | Detections covered | Species covered |
 | --- | ---: | ---: |
-| [Oceania](gallery/oceania.md) | 89.9% | 17.9% |
-| [Africa](gallery/africa.md) | 58.0% | 11.8% |
-| [Asia](gallery/asia.md) | 72.5% | 12.8% |
-| [Europe](gallery/europe.md) | 94.1% | 15.4% |
-| [North America](gallery/north-america.md) | 84.1% | 9.1% |
+| [Oceania](gallery/oceania.md) | 90.7% | 18.4% |
+| [Africa](gallery/africa.md) | 58.0% | 11.9% |
+| [Asia](gallery/asia.md) | 71.0% | 12.0% |
+| [Europe](gallery/europe.md) | 94.1% | 15.7% |
+| [North America](gallery/north-america.md) | 84.1% | 9.2% |
 | [South America](gallery/south-america.md) | 35.1% | 5.7% |
 <!-- /coverage -->
 

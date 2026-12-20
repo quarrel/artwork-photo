@@ -489,6 +489,16 @@
     "licence_url": "https://creativecommons.org/licenses/by/4.0/",
     "direction": "left"
   },
+  "birds/calidris-alba.webp": {
+    "source": "Marco Chan",
+    "profile": "https://www.inaturalist.org/people/that_bee_guy",
+    "url": "https://www.inaturalist.org/photos/232281217",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "pose": "ground",
+    "direction": "left",
+    "medium": "photo"
+  },
   "birds/caligavis-chrysops.webp": {
     "source": "JJ Harrison",
     "url": "https://commons.wikimedia.org/wiki/File:Caligavis_chrysops_-_Lake_Parramatta_Reserve.jpg",
@@ -497,6 +507,16 @@
     "licence": "CC BY-SA 4.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "direction": "right"
+  },
+  "birds/callocephalon-fimbriatum.webp": {
+    "source": "deborod",
+    "profile": "https://www.inaturalist.org/people/deborod",
+    "url": "https://www.inaturalist.org/photos/339153288",
+    "licence": "CC BY-NC 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "pose": "branch",
+    "direction": "left",
+    "medium": "photo"
   },
   "birds/calypte-anna.webp": {
     "source": "Marcel_Pepin",
@@ -947,13 +967,15 @@
     "direction": "left"
   },
   "birds/dacelo-novaeguineae-2.webp": {
-    "source": "Jim Bendon",
-    "url": "https://commons.wikimedia.org/wiki/File:Kookaburra_7_(6949792528).jpg",
-    "pose": "flight",
     "medium": "photo",
+    "pose": "flight",
+    "direction": "right",
+    "source": "Jim Bendon",
+    "url": "https://commons.wikimedia.org/wiki/File:Kookaburra1_(22075844081).jpg",
     "licence": "CC BY-SA 2.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
-    "direction": "left"
+    "profile": "https://www.flickr.com/people/77524419@N03",
+    "notice": "Kookaburra1"
   },
   "birds/dacelo-novaeguineae.webp": {
     "source": "Charles J. Sharp",
@@ -1039,6 +1061,16 @@
     "licence": "CC0 1.0",
     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
     "direction": "left"
+  },
+  "birds/entomyzon-cyanotis.webp": {
+    "source": "Graham Winterflood",
+    "profile": "https://www.inaturalist.org/people/graham_winterflood",
+    "url": "https://www.inaturalist.org/photos/54980379",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "pose": "branch",
+    "direction": "left",
+    "medium": "photo"
   },
   "birds/eolophus-roseicapilla-2.webp": {
     "source": "Charles J. Sharp",
@@ -1222,6 +1254,16 @@
     "licence": "CC BY-SA 4.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "direction": "left"
+  },
+  "birds/gallirallus-philippensis.webp": {
+    "source": "menura",
+    "profile": "https://www.inaturalist.org/people/menura",
+    "url": "https://www.inaturalist.org/photos/394320981",
+    "licence": "CC BY-NC 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "pose": "ground",
+    "direction": "right",
+    "medium": "photo"
   },
   "birds/gallirex-porphyreolophus.webp": {
     "source": "Bernard DUPONT from FRANCE",
@@ -1449,6 +1491,16 @@
     "pose": "branch",
     "medium": "photo",
     "direction": "left"
+  },
+  "birds/leucosarcia-melanoleuca.webp": {
+    "source": "Joel Poyitt",
+    "profile": "https://www.inaturalist.org/people/joelp",
+    "url": "https://www.inaturalist.org/photos/326292615",
+    "licence": "CC BY-NC 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "pose": "ground",
+    "direction": "left",
+    "medium": "photo"
   },
   "birds/luscinia-megarhynchos.webp": {
     "source": "frankielee91",
@@ -2506,6 +2558,16 @@
     "pose": "branch",
     "medium": "photo",
     "direction": "left"
+  },
+  "birds/synoicus-ypsilophorus.webp": {
+    "source": "Brendan Fogarty",
+    "profile": "https://www.inaturalist.org/people/bfogarty",
+    "url": "https://www.inaturalist.org/photos/502172330",
+    "licence": "CC BY-NC 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "pose": "ground",
+    "direction": "left",
+    "medium": "photo"
   },
   "birds/tachyphonus-coronatus.webp": {
     "source": "Ricardo Mitidieri",

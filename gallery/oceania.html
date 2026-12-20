@@ -33,8 +33,8 @@ footer a{text-decoration:underline}
 @media(max-width:460px){main{grid-template-columns:1fr}.art{height:62vw}h1 small{display:block;margin:0}section{position:static}}
 </style>
 <header><strong>Fugleramme　/　Photo</strong><nav aria-label="Continent"><a href="oceania.html" aria-current="page">Oceania</a><a href="europe.html">Europe</a><a href="north-america.html">North America</a><a href="asia.html">Asia</a><a href="africa.html">Africa</a><a href="south-america.html">South America</a></nav></header>
-<section><h1>Oceania <small>69 of the top 100 species</small></h1>
-<div class="turn"><button id="mode" aria-pressed="false">All photos (118)</button>
+<section><h1>Oceania <small>71 of the top 100 species</small></h1>
+<div class="turn"><button id="mode" aria-pressed="false">All photos (120)</button>
 <button id="prev" aria-label="Previous page">←</button><output aria-live="polite"></output><button id="next" aria-label="Next page">→</button></div></section>
 <main><article data-variant="0" hidden>
 <a class="art" href="../birds/trichoglossus-moluccanus-2.webp" target="_blank" title="Full size · Rainbow Lorikeet · flight"><img loading="lazy" src="../birds/trichoglossus-moluccanus-2.webp" alt="Rainbow Lorikeet, flight"></a>
@@ -274,7 +274,7 @@ footer a{text-decoration:underline}
 <a class="art" href="../birds/dacelo-novaeguineae-2.webp" target="_blank" title="Full size · Laughing Kookaburra · flight"><img loading="lazy" src="../birds/dacelo-novaeguineae-2.webp" alt="Laughing Kookaburra, flight"></a>
 <div class="caption"><div class="kicker">№ 20　·　flight</div>
 <h2>Laughing Kookaburra</h2><i>Dacelo novaeguineae</i>
-<div class="credit"><a href="https://commons.wikimedia.org/wiki/File:Kookaburra_7_(6949792528).jpg" title="" target="_blank">Jim Bendon</a>　·　<a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank">CC BY-SA 2.0</a></div></div>
+<div class="credit"><a href="https://commons.wikimedia.org/wiki/File:Kookaburra1_(22075844081).jpg" title="Kookaburra1" target="_blank">Jim Bendon</a>　·　<a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank">CC BY-SA 2.0</a></div></div>
 </article>
 <article data-variant="0" hidden>
 <a class="art" href="../birds/rhipidura-albiscapa-2.webp" target="_blank" title="Full size · Grey Fantail · flight"><img loading="lazy" src="../birds/rhipidura-albiscapa-2.webp" alt="Grey Fantail, flight"></a>
@@ -511,6 +511,12 @@ footer a{text-decoration:underline}
 <div class="credit"><a href="https://www.inaturalist.org/photos/49469942" title="" target="_blank">Andrew Allen</a>　·　<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank">CC BY 4.0</a></div></div>
 </article>
 <article data-variant="0" hidden>
+<a class="art" href="../birds/leucosarcia-melanoleuca.webp" target="_blank" title="Full size · Wonga Pigeon · ground"><img loading="lazy" src="../birds/leucosarcia-melanoleuca.webp" alt="Wonga Pigeon, ground"></a>
+<div class="caption"><div class="kicker">№ 52　·　ground</div>
+<h2>Wonga Pigeon</h2><i>Leucosarcia melanoleuca</i>
+<div class="credit"><a href="https://www.inaturalist.org/photos/326292615" title="" target="_blank">Joel Poyitt</a>　·　<a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank">CC BY-NC 4.0</a></div></div>
+</article>
+<article data-variant="0" hidden>
 <a class="art" href="../birds/acanthiza-pusilla.webp" target="_blank" title="Full size · Brown Thornbill · branch"><img loading="lazy" src="../birds/acanthiza-pusilla.webp" alt="Brown Thornbill, branch"></a>
 <div class="caption"><div class="kicker">№ 53　·　branch</div>
 <h2>Brown Thornbill</h2><i>Acanthiza pusilla</i>
@@ -551,6 +557,12 @@ footer a{text-decoration:underline}
 <div class="caption"><div class="kicker">№ 59　·　ground</div>
 <h2>Common Bronzewing</h2><i>Phaps chalcoptera</i>
 <div class="credit"><a href="https://www.inaturalist.org/photos/627200198" title="" target="_blank">Donald Davesne</a>　·　<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank">CC BY 4.0</a></div></div>
+</article>
+<article data-variant="0" hidden>
+<a class="art" href="../birds/entomyzon-cyanotis.webp" target="_blank" title="Full size · Blue-faced Honeyeater · branch"><img loading="lazy" src="../birds/entomyzon-cyanotis.webp" alt="Blue-faced Honeyeater, branch"></a>
+<div class="caption"><div class="kicker">№ 60　·　branch</div>
+<h2>Blue-faced Honeyeater</h2><i>Entomyzon cyanotis</i>
+<div class="credit"><a href="https://www.inaturalist.org/photos/54980379" title="" target="_blank">Graham Winterflood</a>　·　<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank">CC BY-SA 4.0</a></div></div>
 </article>
 <article data-variant="0" hidden>
 <a class="art" href="../birds/threskiornis-molucca-2.webp" target="_blank" title="Full size · Australian Ibis · flight"><img loading="lazy" src="../birds/threskiornis-molucca-2.webp" alt="Australian Ibis, flight"></a>
@@ -758,7 +770,7 @@ function show(){
  prev.disabled=page===1; next.disabled=page===last
  mode.hidden=birds.every(b=>b.dataset.variant==="0")
  mode.setAttribute('aria-pressed',String(all))
- mode.textContent=all?'One per species':'All photos (118)'
+ mode.textContent=all?'One per species':'All photos (120)'
  scrollTo(0,0)
 }
 prev.onclick=()=>{page--;show()}

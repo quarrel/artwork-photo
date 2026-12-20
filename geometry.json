@@ -635,6 +635,18 @@
    1076
   ]
  },
+ "birds/calidris-alba.webp": {
+  "box": [
+   0.14395,
+   0.00256,
+   0.99693,
+   0.88321
+  ],
+  "cut": [
+   1200,
+   721
+  ]
+ },
  "birds/caligavis-chrysops.webp": {
   "box": [
    0.12,
@@ -645,6 +657,18 @@
   "cut": [
    1200,
    700
+  ]
+ },
+ "birds/callocephalon-fimbriatum.webp": {
+  "box": [
+   0.19208,
+   0,
+   0.96236,
+   0.87004
+  ],
+  "cut": [
+   1036,
+   1108
   ]
  },
  "birds/calypte-anna.webp": {
@@ -1213,14 +1237,14 @@
  },
  "birds/dacelo-novaeguineae-2.webp": {
   "box": [
-   0.0362,
-   0.0437,
-   0.9628,
-   0.9351
+   0.0025,
+   0.17852,
+   0.9525,
+   0.99721
   ],
   "cut": [
-   994,
-   847
+   1200,
+   717
   ]
  },
  "birds/dacelo-novaeguineae.webp": {
@@ -1329,6 +1353,18 @@
   "cut": [
    1099,
    1070
+  ]
+ },
+ "birds/entomyzon-cyanotis.webp": {
+  "box": [
+   0.00127,
+   0,
+   0.99936,
+   0.83731
+  ],
+  "cut": [
+   1200,
+   897
   ]
  },
  "birds/eolophus-roseicapilla-2.webp": {
@@ -1569,6 +1605,18 @@
   "cut": [
    1200,
    751
+  ]
+ },
+ "birds/gallirallus-philippensis.webp": {
+  "box": [
+   0.03609,
+   0.00089,
+   0.99755,
+   0.90409
+  ],
+  "cut": [
+   1200,
+   826
   ]
  },
  "birds/gallirex-porphyreolophus.webp": {
@@ -1857,6 +1905,18 @@
   "cut": [
    641,
    1200
+  ]
+ },
+ "birds/leucosarcia-melanoleuca.webp": {
+  "box": [
+   0.07865,
+   0.0016,
+   0.99663,
+   0.968
+  ],
+  "cut": [
+   1200,
+   843
   ]
  },
  "birds/luscinia-megarhynchos.webp": {
@@ -3189,6 +3249,18 @@
   "cut": [
    1200,
    1024
+  ]
+ },
+ "birds/synoicus-ypsilophorus.webp": {
+  "box": [
+   0.00076,
+   0.0016,
+   0.99469,
+   0.90735
+  ],
+  "cut": [
+   1200,
+   1139
   ]
  },
  "birds/tachyphonus-coronatus.webp": {
