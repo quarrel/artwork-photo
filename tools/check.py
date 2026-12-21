@@ -73,18 +73,32 @@ def check_size(path, geometry, legacy, record):
     return span, min(648 / span, 756 / max(w, h))
 
 
+def check_photo(root, path, record):
+    require(record["medium"] == "photo", path)
+    licence(record)
+    author = record["source"]
+    require(author.strip() and not re.search(r"[|`\n]", author), path)
+    link(record["url"])
+    with Image.open(root / path) as im:
+        require(im.format == "WEBP" and im.mode == "RGBA", path)
+        alpha = im.getchannel("A")
+        require(
+            alpha.getbbox() == (0, 0, *im.size) and alpha.getextrema()[0] == 0,
+            f"{path}: trim transparent margins and check alpha",
+        )
+        return list(im.size)
+
+
 def catalogue(root=ROOT, audit=False):
     manifest = read("manifest.json", root)
     geometry = read("geometry.json", root)
     names = read("names.json", root)
-    style = read("artwork.json", root)
+    style = read("style.json", root)
     require(
-        style["schema_version"] == 1
-        and style["display_name"] == "Photo"
-        and style["rendering"]["paper_halo"] is False
-        and style["terms"] == "LICENSE.md"
-        and style["attribution"] == "ATTRIBUTION.md",
-        "Check artwork.json",
+        isinstance(style, dict)
+        and "paper_halo" in style
+        and style["paper_halo"] is False,
+        "Set paper_halo to false at the top level of style.json",
     )
     birds = {p.relative_to(root).as_posix() for p in (root / "birds").glob("*.webp")}
     perch = "perches/banksia-branch.webp"
@@ -92,6 +106,8 @@ def catalogue(root=ROOT, audit=False):
         set(manifest) == birds | {perch} and (root / perch).is_file(),
         "Manifest and files disagree",
     )
+    check_photo(root, perch, manifest[perch])
+    require(manifest[perch]["region"] == "oceania", perch)
     require(set(geometry) == birds, "Geometry and files disagree")
     legacy = read("tools/legacy-sizes.json", root)
     variants = {}
@@ -104,21 +120,12 @@ def catalogue(root=ROOT, audit=False):
         r = manifest[path]
         pose = r["pose"]
         require(pose in {"branch", "flight", "ground", "water"}, path)
-        require(
-            r["medium"] == "photo" and r["direction"] in {"left", "right", "forward"},
-            path,
-        )
+        require(r["direction"] in {"left", "right", "forward"}, path)
         found.setdefault(stem, set()).add(pose)
-        with Image.open(root / path) as im:
-            require(im.format == "WEBP" and im.mode == "RGBA", path)
-            alpha = im.getchannel("A")
-            require(
-                alpha.getbbox() == (0, 0, *im.size) and alpha.getextrema()[0] == 0,
-                f"{path}: trim transparent margins and check alpha",
-            )
-            require(
-                list(im.size) == geometry[path]["cut"], f"{path}: stale cut dimensions"
-            )
+        require(
+            check_photo(root, path, r) == geometry[path]["cut"],
+            f"{path}: stale cut dimensions",
+        )
         x, y, right, bottom = geometry[path]["box"]
         require(0 <= x < right <= 1 and 0 <= y < bottom <= 1, path)
         span, zoom = check_size(root / path, geometry[path], legacy.get(path), r)
@@ -126,9 +133,7 @@ def catalogue(root=ROOT, audit=False):
             print(
                 f"{path}: box {span:.0f} px, Spotlight {zoom:.2f}x, longest side {max(geometry[path]['cut'])} px"
             )
-        licence(r)
         author = r["source"]
-        require(author.strip() and not re.search(r"[|`\n]", author), path)
         source = link(r["url"])
         creator = link(r["profile"]) if "profile" in r else source
         credit = f"[`{author}`]({creator})"
@@ -155,13 +160,14 @@ def check_variants(key, paths):
 
 
 def credits_table(rows, manifest, perch):
+    plant = manifest[perch]
     header = f"""# Photographers and sources
 
 Thank you to the photographers who shared these birds. Open a bird for its cut-out or **Full photo** for the original photograph and its attribution. The photographer link goes to the credited source when a separate profile has not been verified.
 
 We mask backgrounds, soften edges, crop and resize the photographs. A display may mirror them. Each adaptation keeps the licence shown below. See the [collection terms](LICENSE.md).
 
-The empty frame uses the public domain [banksia illustration]({manifest[perch]["url"]}) from *The Botanical Magazine*, via [Fugleramme Classic](https://github.com/arnegiacomo/fugleramme/blob/main/assets/artwork/classic/ATTRIBUTION.md).
+The empty frame shows a [Scarlet Banksia]({perch}) (*Banksia coccinea*) photographed by [{plant["source"]}]({link(plant["url"])}), [{plant["licence"]}]({link(plant["licence_url"])}). We masked the background, faded the stem, cropped and resized the photograph.
 
 | Bird | Pose | Photographer | Source | Licence |
 | --- | --- | --- | --- | --- |

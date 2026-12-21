@@ -34,10 +34,10 @@ For example, to practise with [Pierre Tellier's magpie](https://www.inaturalist.
 ```sh
 uv run tools/add_bird.py bird.png --style photo --species "Gymnorhina tibicen" \
   --source "Pierre Tellier" --url https://www.inaturalist.org/photos/445200983 \
-  --no-detect --dry-run
+  --pose ground --preview /tmp/magpie.png --no-detect --dry-run
 ```
 
-Confirm the species in the picker. A dry run prints the next filename without writing it. This photograph already ships as variant 3. For a new photograph, substitute its details and omit `--dry-run`. Save the bird box in the browser editor. The tool supplies the filename, WebP, source and URL. Complete that file's entry in [manifest.json](manifest.json) by hand. For example, the existing magpie has this record.
+Confirm the species in the picker. A dry run writes the preview and prints the next filename without adding a bird to the pack. This photograph already ships as variant 3. For a new photograph, substitute its details and omit `--dry-run`. Save the bird box in the browser editor. The tool supplies the filename, WebP, source, URL and pose. Complete that file's entry in [manifest.json](manifest.json) by hand. For example, the existing magpie has this record.
 
 ```json
 {
@@ -76,7 +76,7 @@ To compare poses, divide the eye-to-bill distance by the longer side of each box
 
 Only the box and crop dimensions go into `geometry.json`. The landmarks guide the editor. The frame handles size differences between species separately using compressed body mass.
 
-After a recut, check the box again, even if the dimensions stayed the same. Restart the preview to pick up changes. Use `tools/preview_plates.py` with the saved file and other birds. The importer's `--preview` applies the Classic halo.
+After a recut, check the box again, even if the dimensions stayed the same. Restart the preview to pick up changes. Use `tools/preview_plates.py` with the saved file and other birds. On [supported versions of Fugleramme](README.md#compatibility), the importer's `--preview` also reads [style.json](style.json) and shows the cut-out without extra feathering or paper colour correction.
 
 ## Try it without a detector
 

@@ -37,7 +37,7 @@ def maintain(root, data, check):
             "README.md",
             "geometry.json",
             "manifest.json",
-            "artwork.json",
+            "style.json",
             "names.json",
             "gallery/paper.webp",
             "tools/legacy-sizes.json",

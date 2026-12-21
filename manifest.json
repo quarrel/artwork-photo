@@ -3008,7 +3008,10 @@
   },
   "perches/banksia-branch.webp": {
     "region": "oceania",
-    "source": "curtis",
-    "url": "https://commons.wikimedia.org/wiki/File:Banksia_ericifolia_(Edwards).jpg"
+    "source": "Paul Maurice",
+    "url": "https://www.inaturalist.org/photos/464406531",
+    "licence": "CC BY-NC 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "medium": "photo"
   }
 }

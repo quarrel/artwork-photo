@@ -4,7 +4,7 @@ Thank you to the photographers who shared these birds. Open a bird for its cut-o
 
 We mask backgrounds, soften edges, crop and resize the photographs. A display may mirror them. Each adaptation keeps the licence shown below. See the [collection terms](LICENSE.md).
 
-The empty frame uses the public domain [banksia illustration](https://commons.wikimedia.org/wiki/File:Banksia_ericifolia_(Edwards).jpg) from *The Botanical Magazine*, via [Fugleramme Classic](https://github.com/arnegiacomo/fugleramme/blob/main/assets/artwork/classic/ATTRIBUTION.md).
+The empty frame shows a [Scarlet Banksia](perches/banksia-branch.webp) (*Banksia coccinea*) photographed by [Paul Maurice](<https://www.inaturalist.org/photos/464406531>), [CC BY-NC 4.0](<https://creativecommons.org/licenses/by-nc/4.0/>).
 
 | Bird | Pose | Photographer | Source | Licence |
 | --- | --- | --- | --- | --- |

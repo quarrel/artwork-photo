@@ -8,6 +8,6 @@ The photographers retain their rights. Each cut-out is offered under the licence
 
 When displaying or sharing a collage, give viewers access to the credits, including the creators, source links, licence links and descriptions of edits. For a public frame, a nearby link or QR code to the credits for the installed version is a practical starting point. Retain supplied notices and follow any ShareAlike requirements when sharing adaptations. Do not imply endorsement.
 
-The empty frame's botanical illustration is separately credited in [the credits](ATTRIBUTION.md). Fugleramme is separate software under [its own licence](https://github.com/arnegiacomo/fugleramme/blob/main/LICENSE).
+The [credits](ATTRIBUTION.md) include the Scarlet Banksia photograph shown when the frame is empty. Fugleramme is separate software under [its own licence](https://github.com/arnegiacomo/fugleramme/blob/main/LICENSE).
 
 See Creative Commons on [collections](https://creativecommons.org/faq/#if-i-create-a-collection-that-includes-a-work-offered-under-a-cc-license-which-license-s-may-i-choose-for-the-collection) and [attribution](https://wiki.creativecommons.org/wiki/Recommended_practices_for_attribution).

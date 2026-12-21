@@ -1,9 +1,0 @@
-{
-  "schema_version": 1,
-  "display_name": "Photo",
-  "terms": "LICENSE.md",
-  "attribution": "ATTRIBUTION.md",
-  "rendering": {
-    "paper_halo": false
-  }
-}

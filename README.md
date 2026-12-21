@@ -56,9 +56,9 @@ To update a clone, run `git -C assets/artwork/photo pull --ff-only` from the Fug
 
 ## Compatibility
 
-Tested with [Fugleramme 7f5e73e](https://github.com/arnegiacomo/fugleramme/tree/7f5e73e). Stock rendering can apply a paper halo to white feathers. Extra spacing, inward-facing birds and pose-aware placement depend on the renderer.
+Tested with [Fugleramme a8cf822](https://github.com/arnegiacomo/fugleramme/tree/a8cf822). Photo sets `"paper_halo": false` in [style.json](style.json) to preserve pale feathers and the soft edges of the cut-outs. Fugleramme v1.2.0 and earlier ignore this file and can mistake white plumage for paper.
 
-[artwork.json](artwork.json) proposes style-wide metadata for discussion in [#463](https://github.com/arnegiacomo/fugleramme/issues/463). Stock Fugleramme ignores it. [manifest.json](manifest.json) maps each file to its source and metadata. [geometry.json](geometry.json) supplies the measured bird boxes.
+[manifest.json](manifest.json) maps each file to its source and metadata. [geometry.json](geometry.json) supplies the measured bird boxes. Extra spacing, inward-facing birds and pose-aware placement depend on the renderer.
 
 ## Help improve Photo
 
