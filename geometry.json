@@ -551,6 +551,18 @@
    1158
   ]
  },
+ "birds/burhinus-senegalensis.webp": {
+  "box": [
+   0.1197,
+   0.00148,
+   0.98336,
+   0.97196
+  ],
+  "cut": [
+   1200,
+   873
+  ]
+ },
  "birds/buteo-lineatus.webp": {
   "box": [
    0.0024,
@@ -693,6 +705,18 @@
   "cut": [
    1100,
    354
+  ]
+ },
+ "birds/caprimulgus-pectoralis.webp": {
+  "box": [
+   0.00102,
+   0.04726,
+   0.82326,
+   0.67537
+  ],
+  "cut": [
+   1200,
+   494
   ]
  },
  "birds/cardinalis-cardinalis.webp": {
@@ -947,6 +971,18 @@
    1117
   ]
  },
+ "birds/columba-guinea.webp": {
+  "box": [
+   0.10334,
+   0.14895,
+   0.89774,
+   0.91063
+  ],
+  "cut": [
+   1200,
+   802
+  ]
+ },
  "birds/columba-palumbus.webp": {
   "box": [
    0.00209,
@@ -969,6 +1005,30 @@
   "cut": [
    542,
    1200
+  ]
+ },
+ "birds/copsychus-fulicatus.webp": {
+  "box": [
+   0.18668,
+   0.00088,
+   0.68098,
+   0.93345
+  ],
+  "cut": [
+   1141,
+   1142
+  ]
+ },
+ "birds/copsychus-saularis.webp": {
+  "box": [
+   0.00085,
+   0.00089,
+   0.99915,
+   0.76944
+  ],
+  "cut": [
+   1170,
+   1119
   ]
  },
  "birds/coracina-novaehollandiae-2.webp": {
@@ -1173,6 +1233,18 @@
   "cut": [
    1200,
    934
+  ]
+ },
+ "birds/cuculus-solitarius.webp": {
+  "box": [
+   0.00668,
+   0.0,
+   0.85213,
+   0.69206
+  ],
+  "cut": [
+   1197,
+   630
   ]
  },
  "birds/cyanistes-caeruleus.webp": {
@@ -1427,6 +1499,18 @@
    1107
   ]
  },
+ "birds/eremomela-pusilla.webp": {
+  "box": [
+   0.01057,
+   0.00555,
+   0.99824,
+   0.72083
+  ],
+  "cut": [
+   1135,
+   720
+  ]
+ },
  "birds/erithacus-rubecula.webp": {
   "box": [
    0.2179,
@@ -1461,6 +1545,18 @@
   "cut": [
    673,
    971
+  ]
+ },
+ "birds/eudynamys-scolopaceus.webp": {
+  "box": [
+   0.00259,
+   0.00263,
+   0.7943,
+   0.99561
+  ],
+  "cut": [
+   1157,
+   1139
   ]
  },
  "birds/falco-berigora-2.webp": {
@@ -1775,6 +1871,18 @@
    943
   ]
  },
+ "birds/hierococcyx-sparverioides.webp": {
+  "box": [
+   0.44595,
+   0.00229,
+   0.91523,
+   0.99771
+  ],
+  "cut": [
+   814,
+   875
+  ]
+ },
  "birds/hirundo-neoxena-2.webp": {
   "box": [
    0.1583,
@@ -1895,6 +2003,18 @@
    677
   ]
  },
+ "birds/leucochloris-albicollis.webp": {
+  "box": [
+   0.17963,
+   0.03316,
+   0.85459,
+   0.99893
+  ],
+  "cut": [
+   1200,
+   872
+  ]
+ },
  "birds/leuconotopicus-villosus.webp": {
   "box": [
    0.00327,
@@ -2001,6 +2121,18 @@
   "cut": [
    960,
    1200
+  ]
+ },
+ "birds/megascops-choliba.webp": {
+  "box": [
+   0.24659,
+   0.00069,
+   0.7088,
+   0.99931
+  ],
+  "cut": [
+   1200,
+   1080
   ]
  },
  "birds/melanerpes-carolinus.webp": {
@@ -2183,6 +2315,18 @@
    896
   ]
  },
+ "birds/numida-meleagris.webp": {
+  "box": [
+   0.13346,
+   0.00088,
+   0.99803,
+   0.88586
+  ],
+  "cut": [
+   1200,
+   899
+  ]
+ },
  "birds/nycticorax-nycticorax-2.webp": {
   "box": [
    0.1492,
@@ -2205,6 +2349,18 @@
   "cut": [
    692,
    1200
+  ]
+ },
+ "birds/nyctidromus-albicollis.webp": {
+  "box": [
+   0.0523,
+   0.00176,
+   0.99911,
+   0.86092
+  ],
+  "cut": [
+   1128,
+   568
   ]
  },
  "birds/ocyphaps-lophotes-2.webp": {
@@ -2253,6 +2409,18 @@
   "cut": [
    1100,
    601
+  ]
+ },
+ "birds/otus-senegalensis.webp": {
+  "box": [
+   0.00097,
+   0.00171,
+   0.74297,
+   0.96575
+  ],
+  "cut": [
+   1031,
+   1168
   ]
  },
  "birds/pachycephala-pectoralis.webp": {
@@ -2543,6 +2711,18 @@
    1200
   ]
  },
+ "birds/phylloscopus-inornatus.webp": {
+  "box": [
+   0.05643,
+   0.00098,
+   0.99738,
+   0.73845
+  ],
+  "cut": [
+   1200,
+   801
+  ]
+ },
  "birds/pica-pica.webp": {
   "box": [
    0.13535,
@@ -2553,6 +2733,18 @@
   "cut": [
    1200,
    1102
+  ]
+ },
+ "birds/pica-serica.webp": {
+  "box": [
+   0.00146,
+   0.00083,
+   0.99927,
+   0.92321
+  ],
+  "cut": [
+   1200,
+   1046
   ]
  },
  "birds/pitangus-sulphuratus.webp": {
@@ -2735,6 +2927,18 @@
    882
   ]
  },
+ "birds/procnias-nudicollis.webp": {
+  "box": [
+   0.04636,
+   0.0,
+   0.68433,
+   0.99573
+  ],
+  "cut": [
+   453,
+   702
+  ]
+ },
  "birds/progne-subis.webp": {
   "box": [
    0.13264,
@@ -2769,6 +2973,18 @@
   "cut": [
    1200,
    1033
+  ]
+ },
+ "birds/psilopogon-haemacephalus.webp": {
+  "box": [
+   0.11536,
+   0.01676,
+   0.7278,
+   0.99885
+  ],
+  "cut": [
+   1070,
+   1200
   ]
  },
  "birds/psittacula-krameri.webp": {
@@ -2937,6 +3153,18 @@
   "cut": [
    749,
    1185
+  ]
+ },
+ "birds/saltator-similis.webp": {
+  "box": [
+   0.44989,
+   0.0,
+   0.88085,
+   0.95065
+  ],
+  "cut": [
+   898,
+   851
   ]
  },
  "birds/sayornis-nigricans.webp": {
@@ -3167,6 +3395,18 @@
    952
   ]
  },
+ "birds/stilpnia-vitriolina.webp": {
+  "box": [
+   0.00357,
+   0.00137,
+   0.99287,
+   0.91781
+  ],
+  "cut": [
+   1122,
+   730
+  ]
+ },
  "birds/strepera-graculina-2.webp": {
   "box": [
    0.16128291517323776,
@@ -3251,6 +3491,18 @@
    1024
   ]
  },
+ "birds/synallaxis-spixi.webp": {
+  "box": [
+   0.08105,
+   0.06773,
+   0.99793,
+   0.86671
+  ],
+  "cut": [
+   1200,
+   851
+  ]
+ },
  "birds/synoicus-ypsilophorus.webp": {
   "box": [
    0.00076,
@@ -3299,6 +3551,30 @@
    343
   ]
  },
+ "birds/thraupis-episcopus.webp": {
+  "box": [
+   0.00117,
+   0.00381,
+   0.89409,
+   0.69209
+  ],
+  "cut": [
+   1200,
+   737
+  ]
+ },
+ "birds/thraupis-sayaca.webp": {
+  "box": [
+   0.0033,
+   0.0,
+   0.9912,
+   0.79775
+  ],
+  "cut": [
+   909,
+   623
+  ]
+ },
  "birds/threskiornis-molucca-2.webp": {
   "box": [
    0.1026,
@@ -3333,6 +3609,18 @@
   "cut": [
    1200,
    956
+  ]
+ },
+ "birds/tiaris-olivaceus.webp": {
+  "box": [
+   0.05604,
+   0.1373,
+   0.95865,
+   0.93025
+  ],
+  "cut": [
+   1200,
+   889
   ]
  },
  "birds/todiramphus-sanctus-2.webp": {
@@ -3645,6 +3933,18 @@
   "cut": [
    651,
    1200
+  ]
+ },
+ "birds/uraeginthus-bengalus.webp": {
+  "box": [
+   0.15767,
+   0.00398,
+   0.98812,
+   0.67242
+  ],
+  "cut": [
+   926,
+   754
   ]
  },
  "birds/vanellus-miles-2.webp": {
