@@ -35,6 +35,20 @@ What share of the birds heard in 2025 could we illustrate? **Detections covered*
 
 The photo collection is completely optional. It needs no photo service, account or segmentation software on the frame. Only birds with matching artwork can appear. Keep Classic available so you can switch back.
 
+### Raspberry Pi with Fugleramme v1.4.0 or later
+
+Clone the pack into the frame's data folder on the Pi.
+
+```sh
+git clone --depth 1 https://github.com/quarrel/artwork-photo.git ~/fugleramme/detector/data/artwork/photo
+```
+
+Alternatively if you don't like the terminal: Download [the zip](https://github.com/quarrel/artwork-photo/archive/refs/heads/main.zip), unpack it and rename the `artwork-photo-main` folder to `photo`. Then copy it to `~/fugleramme/detector/data/artwork/` on the Pi. Create the `artwork` folder if it's missing.
+
+Photo should then show up under **Display → Artwork** on the admin page, without a restart. To get new photos later, run `git -C ~/fugleramme/detector/data/artwork/photo pull --ff-only`, or re-download the zip and replace the folder. If you want to remove it, switch to Classic and delete the `photo` folder.
+
+### Docker, or Fugleramme v1.3.0 and earlier
+
 From a Fugleramme source checkout, clone the pack into an unused style directory.
 
 ```sh
