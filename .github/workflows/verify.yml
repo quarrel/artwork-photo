@@ -1,0 +1,8 @@
+# Runs Fugleramme's verification on the style
+name: Verify style
+
+on: [push, pull_request]
+
+jobs:
+  verify:
+    uses: arnegiacomo/fugleramme/.github/workflows/verify-style.yml@main
